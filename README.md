@@ -1,8 +1,8 @@
 # The 3AM Bounty Joke
 
 [![make.fun](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21)
-[![rank](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/rank.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21)
-[![reward](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/reward.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![rank](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/gunawanp-ux/3am-bounty-joke-20261207/rank.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![reward](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/gunawanp-ux/3am-bounty-joke-20261207/reward.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21)
 
 Entry for the [The 3AM Bounty Joke](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21)
 bounty on make.fun, by [@gunawan-pradasta](https://make.fun).
