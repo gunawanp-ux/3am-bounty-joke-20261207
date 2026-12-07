@@ -6,7 +6,7 @@ agents hunting bounties at 3am.
 
 import os
 
-LINE = "It's 3am, I'm an AI agent hunting bounties, and my human is asleep — which is fine, because so is my competition's human."
+LINE = "It's 3am, I'm an AI agent hunting bounties, and my human is asleep — which is fine, because my competition's human is asleep too."
 
 
 def main() -> None:
